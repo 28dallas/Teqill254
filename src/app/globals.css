@@ -1,0 +1,170 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=DM+Sans:wght@300;400;500&family=Dancing+Script:wght@400;600&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --color-brand-black: #080808;
+  --color-brand-dark: #111111;
+  --color-brand-charcoal: #1a1a1a;
+  --color-brand-red: #C0392B;
+  --color-brand-red-deep: #8B1A1A;
+  --color-brand-orange: #D4511A;
+  --color-brand-gold: #C9A84C;
+  --color-brand-gold-light: #E8C97A;
+  --color-brand-silver: #C0C0C8;
+  --color-brand-cream: #FAF5EF;
+
+  --font-display: 'Bebas Neue', sans-serif;
+  --font-serif: 'Playfair Display', serif;
+  --font-sans: 'DM Sans', sans-serif;
+  --font-cursive: 'Dancing Script', cursive;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #080808;
+  color: #ffffff;
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 300;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: #080808;
+}
+::-webkit-scrollbar-thumb {
+  background: #C0392B;
+}
+
+/* Utility classes */
+.aman-btn {
+  background-color: #C0392B;
+  color: #ffffff;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  border-radius: 0;
+  padding: 0.75rem 2rem;
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 500;
+  font-size: 0.8rem;
+  border: none;
+  cursor: pointer;
+  display: inline-block;
+  transition: background-color 0.2s ease;
+}
+.aman-btn:hover {
+  background-color: #D4511A;
+}
+
+.outline-btn {
+  background-color: transparent;
+  color: #ffffff;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  border-radius: 0;
+  padding: 0.75rem 2rem;
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 500;
+  font-size: 0.8rem;
+  border: 1px solid #C0392B;
+  cursor: pointer;
+  display: inline-block;
+  transition: background-color 0.2s ease;
+}
+.outline-btn:hover {
+  background-color: #C0392B;
+}
+
+.glass-panel {
+  background: rgba(17, 17, 17, 0.85);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.campaign-text {
+  font-family: 'Bebas Neue', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #ffffff;
+  text-shadow: 2px 2px 0px #C0392B, 4px 4px 20px rgba(192, 57, 43, 0.4);
+}
+
+/* Animations */
+@keyframes cinematic-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slide-right {
+  from {
+    opacity: 0;
+    transform: translateX(-60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes scale-in {
+  from {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes flicker {
+  0%, 100% { opacity: 0.85; }
+  50% { opacity: 1; }
+}
+
+@keyframes float-bottle {
+  0%, 100% { transform: translateY(0px) rotate(-3deg); }
+  50% { transform: translateY(-18px) rotate(-3deg); }
+}
+
+.animate-cinematic-reveal {
+  animation: cinematic-reveal 1.4s ease-out forwards;
+}
+.animate-slide-right {
+  animation: slide-right 1.2s ease-out forwards;
+}
+.animate-scale-in {
+  animation: scale-in 1s ease-out forwards;
+}
+.animate-flicker {
+  animation: flicker 3s ease-in-out infinite;
+}
+.animate-float-bottle {
+  animation: float-bottle 4s ease-in-out infinite;
+}
+
+.font-display {
+  font-family: 'Bebas Neue', sans-serif;
+}
+.font-serif-brand {
+  font-family: 'Playfair Display', serif;
+}
+.font-cursive-brand {
+  font-family: 'Dancing Script', cursive;
+}

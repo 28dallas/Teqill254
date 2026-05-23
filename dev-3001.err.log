@@ -1,0 +1,8 @@
+⨯ Another next dev server is already running.
+
+- Local:        http://localhost:3000
+- PID:          15156
+- Dir:          C:\Users\shan\OneDrive\Documents\Tequill\aman-tequila
+- Log:          .next\dev\logs\next-development.log
+
+Run taskkill /PID 15156 /F to stop it.

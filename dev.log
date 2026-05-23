@@ -1,0 +1,16 @@
+
+> aman-tequila@0.1.0 dev
+> next dev
+
+▲ Next.js 16.2.6 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://10.8.13.23:3000
+✓ Ready in 1683ms
+Creating turbopack project {
+  dir: 'C:\\Users\\shan\\OneDrive\\Documents\\Tequill\\aman-tequila',
+  testMode: true
+}
+
+○ Compiling / ...
+✓ Finished writing to filesystem cache in 68s
+[?25h

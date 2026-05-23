@@ -1,0 +1,210 @@
+
+
+
+
+<--- Last few GCs --->
+<--- Last few GCs --->
+<--- Last few GCs --->
+<--- Last few GCs --->
+
+
+[34332:000001E848EE9000]     1155 ms: Scavenge 6.2 (7.3) -> 5.5 (10.1) MB, pooled: 0 MB, 100.78 / 0.00 ms  (average mu = 1.000, current mu = 1.000) allocation failure; 
+
+[9376:00000287881FD000]     2084 ms: Scavenge 9.7 (12.5) -> 9.0 (17.2) MB, pooled: 0 MB, 12.90 / 0.00 ms  (average mu = 1.000, current mu = 1.000) allocation failure; 
+[34320:000002626E37E000]     2362 ms: Scavenge 8.9 (11.5) -> 7.6 (11.4) MB, pooled: 0 MB, 50.79 / 0.00 ms  (average mu = 1.000, current mu = 1.000) allocation failure; 
+
+[34464:0000022F7250E000]     2282 ms: Scavenge 8.9 (11.5) -> 7.6 (11.7) MB, pooled: 0 MB, 25.73 / 0.00 ms  (average mu = 1.000, current mu = 1.000) allocation failure; 
+[9376:00000287881FD000]     3217 ms: Scavenge 13.6 (18.6) -> 11.5 (19.0) MB, pooled: 0 MB, 49.39 / 0.00 ms  (average mu = 1.000, current mu = 1.000) allocation failure; 
+
+FATAL ERROR: Zone Allocation failed - process out of memory
+
+[9376:00000287881FD000]     6273 ms: Scavenge 14.8 (19.7) -> 13.4 (29.2) MB, pooled: 0 MB, 18.66 / 0.00 ms  (average mu = 1.000, current mu = 1.000) allocation failure; 
+FATAL ERROR: MarkCompactCollector: young object promotion failed Allocation failed - JavaScript heap out of memory
+----- Native stack trace -----
+FATAL ERROR: Zone Allocation failed - process out of memory
+
+----- Native stack trace -----
+
+----- Native stack trace -----
+FATAL ERROR: Zone Allocation failed - process out of memory
+
+
+ 1: 00007FF720DE0CCF node::OnFatalError+1343
+----- Native stack trace -----
+ 1: 00007FF720DE0CCF node::OnFatalError+1343
+ 1: 00007FF720DE0CCF 
+ 2: 00007FF721A2F697 v8::Function::NewInstance+423
+
+ 2: 00007FF721A2F697 v8::Function::NewInstance+423
+ 2: 00007FF721A2F697 
+ 3: 00007FF7213A9576 v8::SnapshotCreator::GetIsolate+56566
+
+ 3: 00007FF7218300C7 v8::base::AddressSpaceReservation::AddressSpaceReservation+322071
+ 3: 00007FF7213A9576 
+ 4: 00007FF721A2CEAA EVP_MD_CTX_set_update_fn+764602
+<--- Last few GCs --->
+ 4: 00007FF72180F9DE v8::base::AddressSpaceReservation::AddressSpaceReservation+189230
+ 4: 00007FF721A25BA7 
+ 5: 00007FF721A2CC50 EVP_MD_CTX_set_update_fn+764000
+
+ 5: 00007FF72180509D v8::base::AddressSpaceReservation::AddressSpaceReservation+145901
+ 5: 00007FF7214F3BAD 
+ 6: 00007FF7214B3F3F EC_KEY_METHOD_set_verify+79647
+[9376:00000287881FD000]     2084 ms: Scavenge 9.7 (12.5) -> 9.0 (17.2) MB, pooled: 0 MB, 12.90 / 0.00 ms  (average mu = 1.000, current mu = 1.000) allocation failure; 
+ 6: 00007FF721804D4C v8::base::AddressSpaceReservation::AddressSpaceReservation+145052
+ 6: 00007FF7214F2566 
+ 7: 00007FF7214D4B66 EC_KEY_METHOD_set_verify+213830
+[9376:00000287881FD000]     3217 ms: Scavenge 13.6 (18.6) -> 11.5 (19.0) MB, pooled: 0 MB, 49.39 / 0.00 ms  (average mu = 1.000, current mu = 1.000) allocation failure; 
+ 7: 00007FF721804991 v8::base::AddressSpaceReservation::AddressSpaceReservation+144097
+ 7: 00007FF7214E9B56 
+ 8: 00007FF7214EB25B EC_KEY_METHOD_set_verify+305723
+[9376:00000287881FD000]     6273 ms: Scavenge 14.8 (19.7) -> 13.4 (29.2) MB, pooled: 0 MB, 18.66 / 0.00 ms  (average mu = 1.000, current mu = 1.000) allocation failure; 
+ 8: 00007FF721816E88 v8::base::AddressSpaceReservation::AddressSpaceReservation+219096
+ 8: 00007FF7214EB25B 
+ 9: 00007FF7214EA42E EC_KEY_METHOD_set_verify+302094
+
+ 9: 00007FF72221519F v8::platform::DefaultJobHandle::UpdatePriority+591
+ 9: 00007FF7214EA42E 
+10: 00007FF7214EA0E9 EC_KEY_METHOD_set_verify+301257
+FATAL ERROR: Zone Allocation failed - process out of memory
+10: 00007FF720D3081E node::GetNodeReport+90430
+10: 00007FF7214EA0E9 
+11: 00007FF7214E94C1 EC_KEY_METHOD_set_verify+298145
+----- Native stack trace -----
+11: 00007FF721A846D6 uv_thread_detach+150
+11: 00007FF7214F28B0 
+12: 00007FF7214EB25B EC_KEY_METHOD_set_verify+305723
+
+12: 00007FF722CEA033 v8::base::UnsignedDivisionByConstant<unsigned __int64>+2907267
+12: 00007FF7214E9B56 
+13: 00007FF7214EA42E EC_KEY_METHOD_set_verify+302094
+ 1: 00007FF720DE0CCF 
+13: 00007FF886967374 BaseThreadInitThunk+20
+13: 00007FF7214EB25B 
+14: 00007FF7214EA0E9 EC_KEY_METHOD_set_verify+301257
+ 2: 00007FF721A2F697 
+14: 00007FF88803CC91 RtlUserThreadStart+33
+14: 00007FF7214EA42E 
+15: 00007FF7214E94C1 EC_KEY_METHOD_set_verify+298145
+ 3: 00007FF7213A9576 
+15: 00007FF7214FC302 
+16: 00007FF7214EB25B EC_KEY_METHOD_set_verify+305723
+ 4: 00007FF7211D7E72 
+16: 00007FF7214DBDD5 
+17: 00007FF7214EA42E EC_KEY_METHOD_set_verify+302094
+ 5: 00007FF721281473 
+17: 00007FF7214E49DB 
+18: 00007FF7214FC302 EC_KEY_METHOD_set_verify+375522
+ 6: 00007FF72127F37A 
+18: 00007FF7214E3EDA 
+19: 00007FF7214DBDD5 EC_KEY_METHOD_set_verify+243125
+ 7: 00007FF7219A335F 
+19: 00007FF7214D75D7 
+20: 00007FF7214E49DB EC_KEY_METHOD_set_verify+278971
+ 8: 00007FF721280E5B 
+20: 00007FF7214D67A4 
+21: 00007FF7214DA41A EC_KEY_METHOD_set_verify+236538
+ 9: 00007FF72221519F 
+21: 00007FF7214D5A92 
+22: 00007FF7214EB150 EC_KEY_METHOD_set_verify+305456
+10: 00007FF720D3081E 
+
+22: 00007FF7214D573A 
+23: 00007FF7214EA474 EC_KEY_METHOD_set_verify+302164
+11: 00007FF721A846D6 
+<--- Last few GCs --->
+23: 00007FF7214D0D69 
+
+12: 00007FF722CEA033 
+24: 00007FF7214EFDF4 EC_KEY_METHOD_set_verify+325076
+24: 00007FF7219AD0DF 
+25: 00007FF7214EE27E EC_KEY_METHOD_set_verify+318046
+13: 00007FF886967374 
+[31904:000001C2E094A000]      234 ms: Scavenge 8.9 (11.5) -> 7.6 (11.4) MB, pooled: 0 MB, 1.67 / 0.00 ms  (average mu = 1.000, current mu = 1.000) allocation failure; 
+25: 00007FF7219AFEE1 
+26: 00007FF7214EB25B EC_KEY_METHOD_set_verify+305723
+14: 00007FF88803CC91 
+[31904:000001C2E094A000]      302 ms: Scavenge 9.7 (12.5) -> 9.0 (13.7) MB, pooled: 0 MB, 9.84 / 0.00 ms  (average mu = 1.000, current mu = 1.000) allocation failure; 
+26: 00007FF721A38B53 
+27: 00007FF7214EA42E EC_KEY_METHOD_set_verify+302094
+
+27: 00007FF720DFE8C3 
+28: 00007FF7214EFDF4 EC_KEY_METHOD_set_verify+325076
+FATAL ERROR: Committing semi space failed. Allocation failed - JavaScript heap out of memory
+28: 00007FF720DFD06E 
+29: 00007FF7214FB20F EC_KEY_METHOD_set_verify+371183
+----- Native stack trace -----
+29: 0000022F2FDCF64D 
+30: 00007FF7214E49DB EC_KEY_METHOD_set_verify+278971
+
+31: 00007FF7214DA41A EC_KEY_METHOD_set_verify+236538
+ 1: 00007FF720DE0CCF 
+32: 00007FF7214EB150 EC_KEY_METHOD_set_verify+305456
+ 2: 00007FF721A2F697 
+33: 00007FF7214EA474 EC_KEY_METHOD_set_verify+302164
+ 3: 00007FF7218300C7 
+34: 00007FF7214EFDF4 EC_KEY_METHOD_set_verify+325076
+ 4: 00007FF7217C8AEB 
+35: 00007FF7214EE27E EC_KEY_METHOD_set_verify+318046
+ 5: 00007FF7217A053E 
+36: 00007FF7214EB25B EC_KEY_METHOD_set_verify+305723
+ 6: 00007FF721832B62 
+
+37: 00007FF7214EA42E EC_KEY_METHOD_set_verify+302094
+ 7: 00007FF721831B17 
+
+<--- Last few GCs --->
+38: 00007FF7214EFDF4 EC_KEY_METHOD_set_verify+325076
+ 8: 00007FF721842A42 
+<--- Last few GCs --->
+
+39: 00007FF7214FB20F EC_KEY_METHOD_set_verify+371183
+ 9: 00007FF72184256B 
+
+[4216:00000255FBF0D000]       43 ms: Scavenge 4.1 (5.9) -> 3.7 (6.4) MB, pooled: 0 MB, 1.89 / 0.00 ms  (average mu = 1.000, current mu = 1.000) allocation failure; 
+40: 00007FF7214E49DB EC_KEY_METHOD_set_verify+278971
+10: 00007FF722CCE86D 
+[29224:000002283AEEE000]      181 ms: Scavenge 8.9 (11.5) -> 7.6 (11.4) MB, pooled: 0 MB, 1.93 / 0.00 ms  (average mu = 1.000, current mu = 1.000) allocation failure; 
+[4216:00000255FBF0D000]       55 ms: Scavenge 5.2 (6.9) -> 5.0 (9.7) MB, pooled: 0 MB, 1.65 / 0.00 ms  (average mu = 1.000, current mu = 1.000) allocation failure; 
+41: 00007FF7214E3EDA EC_KEY_METHOD_set_verify+276154
+11: 00007FF72182DB90 
+[29224:000002283AEEE000]      231 ms: Scavenge 9.7 (12.5) -> 9.0 (13.7) MB, pooled: 0 MB, 3.98 / 0.00 ms  (average mu = 1.000, current mu = 1.000) allocation failure; 
+
+42: 00007FF7214D75D7 EC_KEY_METHOD_set_verify+224695
+12: 00007FF7218483DA 
+
+FATAL ERROR: MarkCompactCollector: young object promotion failed Allocation failed - JavaScript heap out of memory
+43: 00007FF7214D67A4 EC_KEY_METHOD_set_verify+221060
+
+13: 00007FF721854876 
+
+
+FATAL ERROR: Committing semi space failed. Allocation failed - JavaScript heap out of memory
+----- Native stack trace -----
+44: 00007FF7214D5A92 EC_KEY_METHOD_set_verify+217714
+<--- Last few GCs --->
+14: 00007FF7214265B7 
+<--- Last few GCs --->
+<--- Last few GCs --->
+----- Native stack trace -----
+
+45: 00007FF7214D573A EC_KEY_METHOD_set_verify+216858
+
+15: 000001C29FE775FA 
+
+
+
+
+46: 00007FF7214D0D69 EC_KEY_METHOD_set_verify+197961
+[7380:00000216EF6AB000]      332 ms: Scavenge 8.9 (11.5) -> 7.6 (11.2) MB, pooled: 0 MB, 3.03 / 0.00 ms  (average mu = 1.000, current mu = 1.000) allocation failure; 
+[31508:0000026E91A6C000]      361 ms: Scavenge 8.9 (11.5) -> 7.6 (11.4) MB, pooled: 0 MB, 1.94 / 0.00 ms  (average mu = 1.000, current mu = 1.000) allocation failure; 
+[34708:000001A422951000]      160 ms: Scavenge 8.9 (11.5) -> 7.7 (11.4) MB, pooled: 0 MB, 1.73 / 0.00 ms  (average mu = 1.000, current mu = 1.000) allocation failure; 
+ 1: 00007FF720DE0CCF 
+<--- Last few GCs --->
+47: 00007FF7219AD0DF EVP_MD_CTX_set_update_fn+240879
+[7380:00000216EF6AB000]      342 ms: Mark-Compact 7.8 (11.2) -> 7.3 (12.2) MB, pooled: 0 MB, 7.24 / 0.00 ms  (average mu = 0.978, current mu = 0.978) allocation failure; GC in old space requested
+
+[34708:000001A422951000]      194 ms: Scavenge 9.7 (12.5) -> 9.0 (17.7) MB, pooled: 0 MB, 1.70 / 0.00 ms  (average mu = 1.000, current mu = 1.000) allocation failure; 
+ 2: 00007FF721A2F697 
+memory allocation of 16777216 bytes failed
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
